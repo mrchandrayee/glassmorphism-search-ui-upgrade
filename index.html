@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Glassmorphism Search UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>GLASSMORPHISM<br>SEARCH UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo basic-section" aria-labelledby="basic-heading">
+    <h2 id="basic-heading">BASIC GLASSMORPHISM SEARCH</h2>
+    <div class="scene basic-scene">
+      <div class="search-shell basic-shell">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 5 5"/></svg>
+        <input id="basicSearch" type="search" placeholder="Search products..." autocomplete="off" aria-label="Basic product search">
+        <button class="clear-btn" type="button" aria-label="Clear basic search" hidden>×</button>
+      </div>
+      <div class="basic-results results" id="basicResults" role="listbox" aria-label="Basic search suggestions" hidden></div>
+    </div>
+  </section>
+
+  <p class="follow">FOLLOW FOR MORE UI INSPIRATION</p>
+
+  <section class="demo premium-section" aria-labelledby="premium-heading">
+    <h2 id="premium-heading">PREMIUM GLASSMORPHISM SEARCH</h2>
+    <div class="scene premium-scene">
+      <div class="search-shell premium-shell">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 5 5"/></svg>
+        <div class="premium-input-wrap">
+          <label class="floating-placeholder" for="premiumSearch">Search anything...</label>
+          <input id="premiumSearch" type="search" autocomplete="off" aria-label="Premium product search" aria-controls="premiumResults">
+        </div>
+        <kbd class="search-shortcut">⌘ K</kbd>
+        <button class="clear-btn" type="button" aria-label="Clear premium search" hidden>×</button>
+      </div>
+      <div class="premium-results results" id="premiumResults" role="listbox" aria-label="Premium search suggestions"></div>
+    </div>
+  </section>
+
+  <section class="code-preview" aria-label="Readable code ideas from tutorial">
+    <div class="code-box html-code"><div class="code-title">HTML</div><pre><code>&lt;span class="search-shortcut"&gt;
+  ⌘ K
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="search-results"
+  id="premiumResults"&gt;&lt;/div&gt;
+&lt;/section&gt;</code></pre></div>
+    <div class="code-box js-code"><div class="code-title">JavaScript</div><pre><code>const matches = findMatches(value);
+premiumResults.innerHTML = matches
+  .map(product =&gt; `&lt;div class="premium-result"&gt;
+    ${highlightMatch(product, value)}&lt;/div&gt;`)
+  .join("");
+premiumResults.classList.add("show");</code></pre></div>
+    <div class="code-box css-code"><div class="code-title">CSS</div><pre><code>.premium-result mark {
+  background: rgba(145, 125, 255, .2);
+  color: #b8adff;
+}
+.premium-result:hover,
+.premium-result:focus {
+  background: rgba(255, 255, 255, .08);
+  transform: translateX(4px);
+  outline: none;
+}</code></pre></div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

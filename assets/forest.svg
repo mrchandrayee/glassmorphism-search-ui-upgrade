@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142c2c"/><stop offset=".48" stop-color="#31564d"/><stop offset="1" stop-color="#071a20"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#9fc9a2" stop-opacity=".9"/><stop offset=".35" stop-color="#3e9b91" stop-opacity=".42"/><stop offset="1" stop-color="#071b22" stop-opacity="0"/></radialGradient>
+ <linearGradient id="trunk" x2="1"><stop stop-color="#071619"/><stop offset=".5" stop-color="#23433c"/><stop offset="1" stop-color="#09191c"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+</defs>
+<rect width="1200" height="520" fill="url(#sky)"/>
+<ellipse cx="630" cy="280" rx="380" ry="300" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 0h1200v130Q900 70 600 135T0 120Z" fill="#081c1e" opacity=".7"/>
+<g fill="#0b2426" opacity=".9">
+ <path d="M0 0h100l-20 130 35 100-45 0-30-95-35 40Z"/><path d="M180 0h80l-18 120 35 90-40 0-28-82-35 40Z"/>
+ <path d="M380 0h70l-22 150 32 90-38 0-32-90-25 55Z"/><path d="M1000 0h100l-30 135 38 110h-48l-38-100-32 45Z"/><path d="M1120 0h80v520h-65l30-300-42-100Z"/>
+</g>
+<g stroke="url(#trunk)" stroke-width="32" fill="none" stroke-linecap="round">
+ <path d="M70 520Q100 270 55 -20M80 280L5 190M82 180L145 105"/>
+ <path d="M260 520Q235 300 300 -20M252 290L180 190M263 180L340 115"/>
+ <path d="M470 520Q445 310 480 -20M462 260L390 190M470 180L535 110"/>
+ <path d="M750 520Q730 300 770 -20M745 260L680 175M760 170L830 100"/>
+ <path d="M970 520Q1010 280 940 -20M980 260L1060 175M965 170L900 90"/>
+ <path d="M1140 520Q1110 290 1160 -20M1135 260L1080 190"/>
+</g>
+<g stroke="#456b54" stroke-width="7" opacity=".35" fill="none">
+ <path d="M70 520Q100 270 55 -20M260 520Q235 300 300 -20M470 520Q445 310 480 -20M750 520Q730 300 770 -20M970 520Q1010 280 940 -20"/>
+</g>
+<path d="M0 390Q260 330 470 400T900 390T1200 370V520H0Z" fill="#102e2d" opacity=".9"/>
+<path d="M500 520Q590 430 620 360Q680 435 760 520Z" fill="#8bb69b" opacity=".2"/>
+<path d="M0 500Q300 420 600 480T1200 455V520H0Z" fill="#06161c" opacity=".65"/>
+<g fill="#d5d5a0" opacity=".35"><circle cx="600" cy="240" r="3"/><circle cx="680" cy="300" r="2"/><circle cx="540" cy="350" r="2"/><circle cx="850" cy="380" r="3"/></g>
+</svg>
